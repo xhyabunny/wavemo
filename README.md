@@ -20,7 +20,7 @@ WaveMo is an Audio-Responsive tool that helps you animate your reactive webpage 
 - `t-shadow` changes the shadow dispersion on text elements only.
 - `t-gradient <RGB> <RGB>` *(for accent color)* 3 digit numbers *(0-9)* to mark RGB values, color slides from first RGB to second RGB, depending on intensity.
 - `b-gradient <RGB> <RGB>` *(for background)* same as above but background.
-- `custom` add your custom CSS style. *(more info [here](https://wvmo.xhyabunny.org/))*
+- `custom` add your custom CSS style. *(more info [here](https://wvmo.netlify.app/))*
 
 # VISITS OVER THE TIME
 <p align="center">
